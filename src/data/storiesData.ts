@@ -1,0 +1,261 @@
+import { Story } from '../types';
+
+export const storiesData: Story[] = [
+  {
+    id: 'story_rabbit',
+    title: 'The Little Rabbit',
+    titleKhmer: 'ទន្សាយតូច',
+    coverEmoji: '🐰',
+    level: 'A1',
+    levelLabel: 'A1 — Easy',
+    levelLabelKhmer: 'A1 — ងាយស្រួល',
+    description: 'A story about a happy little rabbit named Tom and his morning adventure.',
+    descriptionKhmer: 'រឿងនិទានអំពីទន្សាយតូចឈ្មោះ Tom និងដំណើរផ្សងព្រេងពេលព្រឹក។',
+    moral: 'Kindness and making new friends brings happiness!',
+    moralKhmer: 'ចិត្តល្អ និងការចេះរាប់អានមិត្តភក្តិ នាំមកនូវសេចក្តីរីករាយ!',
+    pages: [
+      {
+        pageNumber: 1,
+        imageEmoji: '🐰🏡',
+        english: 'Tom is a little rabbit. He is white and fluffy.',
+        khmer: 'Tom គឺជាទន្សាយតូចមួយ។ វាមានពណ៌ស និងរោមទន់ល្មើយ។',
+        highlightWords: [
+          { en: 'Rabbit', km: 'ទន្សាយ' },
+          { en: 'White', km: 'ពណ៌ស' },
+        ],
+      },
+      {
+        pageNumber: 2,
+        imageEmoji: '🏡🌲',
+        english: 'Tom lives in a small house near the green forest.',
+        khmer: 'Tom រស់នៅក្នុងផ្ទះតូចមួយក្បែរព្រៃពណ៌បៃតង។',
+        highlightWords: [
+          { en: 'House', km: 'ផ្ទះ' },
+          { en: 'Forest', km: 'ព្រៃឈើ' },
+        ],
+      },
+      {
+        pageNumber: 3,
+        imageEmoji: '☀️🌸',
+        english: 'One sunny morning, Tom goes to the flower park.',
+        khmer: 'នៅព្រឹកថ្ងៃមានពន្លឺព្រះអាទិត្យមួយ Tom ទៅលេងសួនផ្កា។',
+        highlightWords: [
+          { en: 'Morning', km: 'ពេលព្រឹក' },
+          { en: 'Park', km: 'សួនច្បារ' },
+        ],
+      },
+      {
+        pageNumber: 4,
+        imageEmoji: '🥕😋',
+        english: 'He sees big orange carrots. "Yummy!" says Tom.',
+        khmer: 'វាឃើញការ៉ុតពណ៌ទឹកក្រូចធំៗ។ "ឆ្ងាញ់ណាស់!" Tom និយាយ។',
+        highlightWords: [
+          { en: 'Carrots', km: 'ការ៉ុត' },
+          { en: 'Yummy', km: 'ឆ្ងាញ់' },
+        ],
+      },
+      {
+        pageNumber: 5,
+        imageEmoji: '🐰🐦🤝',
+        english: 'Tom shares his sweet carrots with a blue bird. They become best friends!',
+        khmer: 'Tom ចែករំលែកការ៉ុតផ្អែមៗរបស់វាទៅកាន់សត្វស្លាបពណ៌ខៀវ។ ពួកគេក្លាយជាមិត្តល្អបំផុតនឹងគ្នា!',
+        highlightWords: [
+          { en: 'Share', km: 'ចែករំលែក' },
+          { en: 'Friends', km: 'មិត្តភក្តិ' },
+        ],
+      },
+    ],
+    quizQuestions: [
+      {
+        id: 'sq_1',
+        type: 'en_to_km',
+        questionEn: 'What animal is Tom?',
+        questionKhmer: 'តើ Tom ជាសត្វអ្វី?',
+        emoji: '🐰',
+        options: [
+          { id: '1', textEn: 'Dog', textKhmer: 'ឆ្កែ', isCorrect: false },
+          { id: '2', textEn: 'Rabbit', textKhmer: 'ទន្សាយ', isCorrect: true },
+          { id: '3', textEn: 'Cat', textKhmer: 'ឆ្មា', isCorrect: false },
+          { id: '4', textEn: 'Bird', textKhmer: 'បក្សី', isCorrect: false },
+        ],
+        xpReward: 20,
+      },
+      {
+        id: 'sq_2',
+        type: 'en_to_km',
+        questionEn: 'What does Tom share with the bird?',
+        questionKhmer: 'តើ Tom ចែករំលែកអ្វីដល់កូនបក្សី?',
+        emoji: '🥕',
+        options: [
+          { id: '1', textEn: 'Apples', textKhmer: 'ផ្លែប៉ោម', isCorrect: false },
+          { id: '2', textEn: 'Carrots', textKhmer: 'ការ៉ុត', isCorrect: true },
+          { id: '3', textEn: 'Bread', textKhmer: 'នំប៉័ង', isCorrect: false },
+          { id: '4', textEn: 'Fish', textKhmer: 'ត្រី', isCorrect: false },
+        ],
+        xpReward: 20,
+      },
+    ],
+  },
+  {
+    id: 'story_elephant',
+    title: 'Kiri the Happy Elephant',
+    titleKhmer: 'គីរី ដំរីរីករាយ',
+    coverEmoji: '🐘',
+    level: 'A1',
+    levelLabel: 'A1 — Easy',
+    levelLabelKhmer: 'A1 — ងាយស្រួល',
+    description: 'Meet Kiri, a friendly young elephant who loves spraying water and helping friends.',
+    descriptionKhmer: 'ជួបជាមួយ គីរី ជាកូនដំរីរួសរាយ ដែលចូលចិត្តបាញ់ទឹក និងជួយមិត្តភក្តិ។',
+    moral: 'Helping others makes the world a happier place.',
+    moralKhmer: 'ការជួយអ្នកដទៃ ធ្វើឱ្យពិភពលោកពោរពេញដោយស្នាមញញឹម។',
+    pages: [
+      {
+        pageNumber: 1,
+        imageEmoji: '🐘🌿',
+        english: 'Kiri is a young elephant with a long trunk.',
+        khmer: 'គីរី គឺជាកូនដំរីមួយក្បាលដែលមានប្រមោយវែង។',
+        highlightWords: [
+          { en: 'Elephant', km: 'ដំរី' },
+          { en: 'Trunk', km: 'ប្រមោយ' },
+        ],
+      },
+      {
+        pageNumber: 2,
+        imageEmoji: '💧☀️',
+        english: 'The weather is very hot today. The flowers look thirsty.',
+        khmer: 'អាកាសធាតុថ្ងៃនេះក្តៅខ្លាំងណាស់។ ផ្កាទាំងឡាយហាក់ដូចជាស្រេកទឹក។',
+        highlightWords: [
+          { en: 'Hot', km: 'ក្តៅ' },
+          { en: 'Water', km: 'ទឹក' },
+        ],
+      },
+      {
+        pageNumber: 3,
+        imageEmoji: '🐘💦🌸',
+        english: 'Kiri drinks water from the river and sprays it like rain!',
+        khmer: 'គីរី បឺតទឹកពីទន្លេ រួចបាញ់ស្រោចដូចជាទឹកភ្លៀង!',
+        highlightWords: [
+          { en: 'River', km: 'ទន្លេ' },
+          { en: 'Rain', km: 'ភ្លៀង' },
+        ],
+      },
+      {
+        pageNumber: 4,
+        imageEmoji: '🌸🌺🌻',
+        english: 'All the beautiful flowers bloom happily.',
+        khmer: 'ផ្កាស្រស់ស្អាតទាំងអស់រីកស្គុះស្គាយយ៉ាងស្រស់បំព្រង។',
+        highlightWords: [
+          { en: 'Flowers', km: 'ផ្កា' },
+          { en: 'Beautiful', km: 'ស្រស់ស្អាត' },
+        ],
+      },
+      {
+        pageNumber: 5,
+        imageEmoji: '🐘🐒🦁🎉',
+        english: 'The monkey and the lion say, "Thank you, Kiri! You are our hero!"',
+        khmer: 'សត្វស្វា និងសត្វតោនិយាយថា "អរគុណ គីរី! អ្នកគឺជាវីរបុរសរបស់យើង!"',
+        highlightWords: [
+          { en: 'Thank you', km: 'អរគុណ' },
+          { en: 'Hero', km: 'វីរបុរស' },
+        ],
+      },
+    ],
+    quizQuestions: [
+      {
+        id: 'sq_3',
+        type: 'en_to_km',
+        questionEn: 'How does Kiri spray water?',
+        questionKhmer: 'តើ គីរី បាញ់ទឹកដោយរបៀបណា?',
+        emoji: '🐘',
+        options: [
+          { id: '1', textEn: 'With his trunk', textKhmer: 'ដោយប្រើប្រមោយ', isCorrect: true },
+          { id: '2', textEn: 'With a cup', textKhmer: 'ដោយប្រើកែវ', isCorrect: false },
+          { id: '3', textEn: 'With wings', textKhmer: 'ដោយប្រើស្លាប', isCorrect: false },
+          { id: '4', textEn: 'With a fan', textKhmer: 'ដោយប្រើកង្ហារ', isCorrect: false },
+        ],
+        xpReward: 20,
+      },
+    ],
+  },
+  {
+    id: 'story_kite',
+    title: 'The Flying Kite',
+    titleKhmer: 'ខ្លែងហោះលើមេឃ',
+    coverEmoji: '🪁',
+    level: 'A2',
+    levelLabel: 'A2 — Elementary',
+    levelLabelKhmer: 'A2 — កម្រិតបឋម',
+    description: 'Sophea and her brother fly a colorful kite on a windy afternoon.',
+    descriptionKhmer: 'សុភា និងប្អូនប្រុស បង្ហោះខ្លែងចម្រុះពណ៌នៅពេលរសៀលមានខ្យល់បក់ត្រជាក់។',
+    moral: 'Teamwork makes playing outdoor games so much fun!',
+    moralKhmer: 'ការសហការគ្នា ធ្វើឱ្យការលេងហ្គេមក្រៅផ្ទះកាន់តែសប្បាយរីករាយ!',
+    pages: [
+      {
+        pageNumber: 1,
+        imageEmoji: '👧👦🪁',
+        english: 'Sophea and Dara have a bright red and yellow kite.',
+        khmer: 'សុភា និងតារា មានខ្លែងពណ៌ក្រហម និងពណ៌លឿងមួយយ៉ាងស្រស់ស្អាត។',
+        highlightWords: [
+          { en: 'Kite', km: 'ខ្លែង' },
+          { en: 'Yellow', km: 'ពណ៌លឿង' },
+        ],
+      },
+      {
+        pageNumber: 2,
+        imageEmoji: '💨🌾',
+        english: 'A gentle breeze blows across the green meadow.',
+        khmer: 'ខ្យល់ត្រជាក់បក់រំភើយៗកាត់វាលស្មៅពណ៌បៃតង។',
+        highlightWords: [
+          { en: 'Wind', km: 'ខ្យល់' },
+          { en: 'Green', km: 'ពណ៌បៃតង' },
+        ],
+      },
+      {
+        pageNumber: 3,
+        imageEmoji: '🏃‍♂️🪁☁️',
+        english: 'Dara runs fast, and the kite lifts high into the blue sky.',
+        khmer: 'តារារត់យ៉ាងលឿន ហើយខ្លែងហោះឡើងខ្ពស់ត្រដែតលើផ្ទៃមេឃពណ៌ខៀវ។',
+        highlightWords: [
+          { en: 'Sky', km: 'ផ្ទៃមេឃ' },
+          { en: 'High', km: 'ខ្ពស់' },
+        ],
+      },
+      {
+        pageNumber: 4,
+        imageEmoji: '🌈😊',
+        english: 'The kite looks like a rainbow dancing with the clouds.',
+        khmer: 'ខ្លែងនោះមើលទៅដូចជាឥន្ទធនូដែលកំពុងរាំជាមួយពពក។',
+        highlightWords: [
+          { en: 'Rainbow', km: 'ឥន្ទធនូ' },
+          { en: 'Clouds', km: 'ពពក' },
+        ],
+      },
+      {
+        pageNumber: 5,
+        imageEmoji: '🌅🏠',
+        english: 'At sunset, they walk home with happy smiles on their faces.',
+        khmer: 'នៅពេលព្រះអាទិត្យលិច ពួកគេដើរត្រឡប់ទៅផ្ទះវិញដោយស្នាមញញឹមពោរពេញដោយក្តីសុខ។',
+        highlightWords: [
+          { en: 'Sunset', km: 'ពេលថ្ងៃលិច' },
+          { en: 'Smiles', km: 'ស្នាមញញឹម' },
+        ],
+      },
+    ],
+    quizQuestions: [
+      {
+        id: 'sq_4',
+        type: 'en_to_km',
+        questionEn: 'What color is the kite?',
+        questionKhmer: 'តើខ្លែងមានពណ៌អ្វីខ្លះ?',
+        emoji: '🪁',
+        options: [
+          { id: '1', textEn: 'Red and Yellow', textKhmer: 'ក្រហម និងលឿង', isCorrect: true },
+          { id: '2', textEn: 'Black and White', textKhmer: 'ខ្មៅ និងស', isCorrect: false },
+          { id: '3', textEn: 'Green and Pink', textKhmer: 'បៃតង និងផ្កាឈូក', isCorrect: false },
+          { id: '4', textEn: 'Purple and Blue', textKhmer: 'ស្វាយ និងខៀវ', isCorrect: false },
+        ],
+        xpReward: 20,
+      },
+    ],
+  },
+];
